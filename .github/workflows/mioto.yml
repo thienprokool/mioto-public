@@ -1,0 +1,27 @@
+name: Mioto check
+on:
+  schedule:
+    - cron: "0 1,5,9,13 * * *"   # 8h, 12h, 16h, 20h gio VN
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install playwright && playwright install --with-deps chromium
+      - name: Run check
+        run: python mioto_check.py | tee result.txt
+      - name: Save state
+        run: |
+          git config user.name "mioto-bot"
+          git config user.email "mioto-bot@users.noreply.github.com"
+          mkdir -p debug && touch debug/.keep
+          git add state.json new_cars.json debug
+          git diff --cached --quiet || git commit -m "state $(date -u +%F)"
+          git push
