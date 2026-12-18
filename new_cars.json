@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T06:17:33Z",
+ "updated_at": "2026-12-18T15:39:38Z",
  "new_cars": [
   {
    "found_at": "2026-12-17T19:24:29Z",
@@ -8,6 +8,14 @@
    "price_per_day": "6.314K",
    "text": "Giao xe tận nơi MERCEDES S450 L LUXURY 2018 Số tự động 4 chỗ Xăng Phường Tân Định, Quận 1 Chưa có chuyến 6.314K /ngày",
    "url": "https://www.mioto.vn/car/mercedes-s450-l-luxury-2018/KK53KG"
+  },
+  {
+   "found_at": "2026-12-18T15:39:38Z",
+   "id": "K43G9M",
+   "group": "byd",
+   "price_per_day": "1.565K",
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD SEALION 6 PREMIUM 2025 Số tự động 5 chỗ Xăng & điện Phường Bình Trưng Đông, Quận Thủ Đức Chưa có chuyến 1.587K 1.565K /ngày 947K gói 4 giờ Thời g",
+   "url": "https://www.mioto.vn/car/byd-sealion-6-premium-2025/K43G9M"
   }
  ]
 }

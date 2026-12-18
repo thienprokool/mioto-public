@@ -51,7 +51,7 @@
    "area": "Q10",
    "price": "3.054K",
    "group": "mercedes",
-   "text": "Miễn thế chấp MERCEDES GLC200 4MATIC 2022 Số tự động 5 chỗ Xăng Phường 12, Quận 10 5.0 • 4 chuyến 3.054K /ngày 1.832K gói 4 giờ",
+   "text": "Miễn thế chấp MERCEDES GLC200 4MATIC 2022 Số tự động 5 chỗ Xăng Phường 12, Quận 10 5.0 • 5 chuyến 3.054K /ngày 1.832K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-glc200-4matic-2022/K2P356",
    "last_seen": "2026-12-18"
   },
@@ -366,7 +366,7 @@
    "area": "Thu Duc",
    "price": "1.188K",
    "group": "mercedes",
-   "text": "Giảm 11% - Chuyến đầu Miễn thế chấp MERCEDES C300 2013 Số tự động 5 chỗ Xăng Phường Hiệp Phú, Quận Thủ Đức Chưa có chuyến 1.205K 1.085K /ngày 723K gói 4 giờ",
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp MERCEDES C300 2013 Số tự động 5 chỗ Xăng Phường Hiệp Phú, Quận Thủ Đức Chưa có chuyến 1.205K 1.188K /ngày 723K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-c300-2013/KE6NX4",
    "last_seen": "2026-12-18"
   },
@@ -390,7 +390,7 @@
    "area": "Q12",
    "price": "962K",
    "group": "mercedes",
-   "text": "Giảm 12% - Chuyến đầu Miễn thế chấp Giao xe tận nơi MERCEDES C230 2009 Số tự động 5 chỗ Xăng Phường Tân Thới Hiệp, Quận 12 Chưa có chuyến 976K 876K /ngày 585K gói 4 giờ",
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi MERCEDES C230 2009 Số tự động 5 chỗ Xăng Phường Tân Thới Hiệp, Quận 12 Chưa có chuyến 976K 962K /ngày 585K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-c230-2009/KGF4MQ",
    "last_seen": "2026-12-18"
   },
@@ -399,7 +399,7 @@
    "area": "Thu Dau Mot",
    "price": "2.626K",
    "group": "mercedes",
-   "text": "Giảm 4% - Chuyến đầu Giao xe tận nơi MERCEDES C200 EXCLUSIVE 2025 Số tự động 5 chỗ Xăng Phường Hiệp An, Thủ Dầu Một Chưa có chuyến 2.640K 2.540K /ngày 1.584K gói 4 giờ",
+   "text": "Giảm 1% - Chuyến đầu Giao xe tận nơi MERCEDES C200 EXCLUSIVE 2025 Số tự động 5 chỗ Xăng Phường Hiệp An, Thủ Dầu Một Chưa có chuyến 2.640K 2.626K /ngày 1.584K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-c200-exclusive-2025/KKVPPP",
    "last_seen": "2026-12-18"
   },
@@ -926,7 +926,7 @@
    "last_seen": "2026-12-18"
   },
   "KE3W8J": {
-   "text": "Giảm 11% - Chuyến đầu Giao xe tận nơi BYD ATTO 2 2025 Số tự động 4 chỗ Điện Phường Phú Mỹ, Thủ Dầu Một 4.3 • 2 chuyến 1.124K 1.000K /ngày",
+   "text": "Giảm 1% - Chuyến đầu Giao xe tận nơi BYD ATTO 2 2025 Số tự động 4 chỗ Điện Phường Phú Mỹ, Thủ Dầu Một 4.3 • 2 chuyến 1.518K 1.510K /ngày",
    "url": "https://www.mioto.vn/car/byd-atto-2-2025/KE3W8J",
    "group": "byd",
    "last_seen": "2026-12-18"
@@ -971,6 +971,12 @@
    "text": "Giao xe tận nơi MERCEDES S450 L LUXURY 2018 Số tự động 4 chỗ Xăng Phường Tân Định, Quận 1 Chưa có chuyến 6.314K /ngày",
    "url": "https://www.mioto.vn/car/mercedes-s450-l-luxury-2018/KK53KG",
    "group": "mercedes",
+   "last_seen": "2026-12-18"
+  },
+  "K43G9M": {
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD SEALION 6 PREMIUM 2025 Số tự động 5 chỗ Xăng & điện Phường Bình Trưng Đông, Quận Thủ Đức Chưa có chuyến 1.587K 1.565K /ngày 947K gói 4 giờ Thời g",
+   "url": "https://www.mioto.vn/car/byd-sealion-6-premium-2025/K43G9M",
+   "group": "byd",
    "last_seen": "2026-12-18"
   }
  }
