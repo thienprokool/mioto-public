@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T07:22:25Z",
+ "updated_at": "2026-12-22T16:32:14Z",
  "new_cars": [
   {
    "found_at": "2026-12-17T19:24:29Z",
@@ -24,6 +24,14 @@
    "price_per_day": "1.829K",
    "text": "Giảm 6% - Chuyến đầu Giao xe tận nơi MERCEDES E250 2017 Số tự động 4 chỗ Xăng Phường 12, Quận 10 Chưa có chuyến 1.929K 1.829K /ngày 1.157K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-e250-2017/KER2ZM"
+  },
+  {
+   "found_at": "2026-12-22T16:32:14Z",
+   "id": "KLUWYD",
+   "group": "mercedes",
+   "price_per_day": "1.791K",
+   "text": "Miễn thế chấp MERCEDES C200 2019 Số tự động 4 chỗ Xăng Phường 02, Quận Tân Bình 4.6 • 17 chuyến 1.791K /ngày 1.075K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/mercedes-c200-2019/KLUWYD"
   }
  ]
 }

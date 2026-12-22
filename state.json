@@ -60,7 +60,7 @@
    "area": "Q7",
    "price": "1.432K",
    "group": "mercedes",
-   "text": "Giảm 5% - Chuyến đầu Miễn thế chấp Giao xe tận nơi MERCEDES C200 EXCLUSIVE 2015 Số tự động 4 chỗ Xăng Phường Tân Thuận Tây, Quận 7 4.2 • 24 chuyến 1.514K 1.438K /ngày 895K gói 4 giờ",
+   "text": "Giảm 5% - Chuyến đầu Miễn thế chấp Giao xe tận nơi MERCEDES C200 EXCLUSIVE 2015 Số tự động 4 chỗ Xăng Phường Tân Thuận Tây, Quận 7 5.0 • 25 chuyến 1.514K 1.438K /ngày 895K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-c200-exclusive-2015/KL7M3P",
    "last_seen": "2026-12-22"
   },
@@ -141,7 +141,7 @@
    "area": "Tan Binh",
    "price": "1.517K",
    "group": "mercedes",
-   "text": "Giảm 10% - Chuyến đầu MERCEDES C200 EXCLUSIVE 2020 Số tự động 5 chỗ Xăng Phường 01, Quận Tân Bình 4.3 • 2 chuyến 1.756K 1.581K /ngày 1.054K gói 4 giờ",
+   "text": "MERCEDES C200 EXCLUSIVE 2020 Số tự động 5 chỗ Xăng Phường 01, Quận Tân Bình 4.3 • 2 chuyến 1.837K /ngày 1.102K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-c200-exclusive-2020/K3PK8E",
    "last_seen": "2026-12-22"
   },
@@ -525,7 +525,7 @@
    "area": "Tan Binh",
    "price": "2.952K",
    "group": "bmw",
-   "text": "Giao xe tận nơi BMW 330I M SPORT 2026 Số tự động 4 chỗ Xăng Phường 13, Quận Tân Bình 5.0 • 2 chuyến 4.018K /ngày 1.722K gói 4 giờ",
+   "text": "Giao xe tận nơi BMW 330I M SPORT 2026 Số tự động 4 chỗ Xăng Phường 13, Quận Tân Bình 5.0 • 2 chuyến 2.952K /ngày 1.722K gói 4 giờ",
    "url": "https://www.mioto.vn/car/bmw-330i-m-sport-2026/KHA43D",
    "last_seen": "2026-12-22"
   },
@@ -552,7 +552,7 @@
    "area": "Go Vap",
    "price": "1.326K",
    "group": "bmw",
-   "text": "Giao xe tận nơi BMW 320i 2013 Số tự động 5 chỗ Xăng Phường 10, Quận Gò Vấp Chưa có chuyến 2.387K /ngày 796K gói 4 giờ",
+   "text": "Giao xe tận nơi BMW 320i 2013 Số tự động 5 chỗ Xăng Phường 10, Quận Gò Vấp Chưa có chuyến 1.326K /ngày 796K gói 4 giờ",
    "url": "https://www.mioto.vn/car/bmw-320i--2013/KHA4ES",
    "last_seen": "2026-12-22"
   },
@@ -579,7 +579,7 @@
    "area": "Go Vap",
    "price": "2.034K",
    "group": "bmw",
-   "text": "Giảm 1% - Chuyến đầu Giao xe tận nơi BMW 520i 2013 Số tự động 5 chỗ Xăng Phường 12, Quận Gò Vấp 5.0 • 36 chuyến 2.893K 2.865K /ngày 1.240K gói 4 giờ",
+   "text": "Giao xe tận nơi BMW 520i 2013 Số tự động 5 chỗ Xăng Phường 12, Quận Gò Vấp 5.0 • 36 chuyến 2.034K /ngày 1.240K gói 4 giờ",
    "url": "https://www.mioto.vn/car/bmw-520i-2013/K2CBIQ",
    "last_seen": "2026-12-22"
   },
@@ -926,7 +926,7 @@
    "last_seen": "2026-12-22"
   },
   "KE3W8J": {
-   "text": "Giảm 11% - Chuyến đầu Giao xe tận nơi BYD ATTO 2 2025 Số tự động 4 chỗ Điện Phường Phú Mỹ, Thủ Dầu Một 4.3 • 2 chuyến 1.124K 1.000K /ngày",
+   "text": "Giảm 6% - Chuyến đầu Giao xe tận nơi BYD ATTO 2 2025 Số tự động 4 chỗ Điện Phường Phú Mỹ, Thủ Dầu Một 4.3 • 2 chuyến 1.458K 1.378K /ngày",
    "url": "https://www.mioto.vn/car/byd-atto-2-2025/KE3W8J",
    "group": "byd",
    "last_seen": "2026-12-22"
@@ -980,8 +980,14 @@
    "last_seen": "2026-12-22"
   },
   "KER2ZM": {
-   "text": "Giảm 1% - Chuyến đầu Giao xe tận nơi MERCEDES E250 2017 Số tự động 4 chỗ Xăng Phường 12, Quận 10 Chưa có chuyến 1.929K 1.914K /ngày 1.157K gói 4 giờ",
+   "text": "Giao xe tận nơi MERCEDES E250 2017 Số tự động 4 chỗ Xăng Phường 12, Quận 10 Chưa có chuyến 1.929K /ngày 1.157K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-e250-2017/KER2ZM",
+   "group": "mercedes",
+   "last_seen": "2026-12-22"
+  },
+  "KLUWYD": {
+   "text": "Miễn thế chấp MERCEDES C200 2019 Số tự động 4 chỗ Xăng Phường 02, Quận Tân Bình 4.6 • 17 chuyến 1.791K /ngày 1.075K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/mercedes-c200-2019/KLUWYD",
    "group": "mercedes",
    "last_seen": "2026-12-22"
   }
