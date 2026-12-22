@@ -1,10 +1,13 @@
 name: Mioto check
 on:
   schedule:
-    - cron: "0 1,5,9,13 * * *"   # 8h, 12h, 16h, 20h gio VN
+    - cron: "23 0-15 * * *"   # phut 23 moi gio, 7h23 den 22h23 gio VN
   workflow_dispatch: {}
 permissions:
   contents: write
+concurrency:
+  group: mioto-check
+  cancel-in-progress: false
 jobs:
   check:
     runs-on: ubuntu-latest
