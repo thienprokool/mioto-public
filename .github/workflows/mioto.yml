@@ -5,6 +5,9 @@ on:
   workflow_dispatch: {}
 permissions:
   contents: write
+defaults:
+  run:
+    shell: bash   # bash -eo pipefail: loi cua mioto_check.py khong bi tee che
 concurrency:
   group: mioto-check
   cancel-in-progress: false
