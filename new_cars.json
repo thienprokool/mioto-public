@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:32:14Z",
+ "updated_at": "2026-12-23T06:21:35Z",
  "new_cars": [
   {
    "found_at": "2026-12-17T19:24:29Z",
@@ -32,6 +32,14 @@
    "price_per_day": "1.791K",
    "text": "Miễn thế chấp MERCEDES C200 2019 Số tự động 4 chỗ Xăng Phường 02, Quận Tân Bình 4.6 • 17 chuyến 1.791K /ngày 1.075K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-c200-2019/KLUWYD"
+  },
+  {
+   "found_at": "2026-12-23T06:21:35Z",
+   "id": "K483J4",
+   "group": "byd",
+   "price_per_day": "1.091K",
+   "text": "Miễn thế chấp Giao xe tận nơi BYD M6 2025 Số tự động 7 chỗ Điện Phường Bình Trị Đông A, Quận Bình Tân Chưa có chuyến 1.091K /ngày",
+   "url": "https://www.mioto.vn/car/byd-m6-2025/K483J4"
   }
  ]
 }
