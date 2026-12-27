@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T06:06:57Z",
+ "updated_at": "2026-12-27T13:37:20Z",
  "new_cars": [
   {
    "found_at": "2026-12-20T15:06:36Z",
@@ -32,6 +32,14 @@
    "price_per_day": "1.528K",
    "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD SEALION 6 PREMIUM 2026 Số tự động 5 chỗ Xăng & điện Phường An Lạc, Quận Bình Tân Chưa có chuyến 1.550K 1.528K /ngày 930K gói 4 giờ",
    "url": "https://www.mioto.vn/car/byd-sealion-6-premium-2026/KDYAQS"
+  },
+  {
+   "found_at": "2026-12-27T13:37:20Z",
+   "id": "KH24ZS",
+   "group": "mercedes",
+   "price_per_day": "2.275K",
+   "text": "Giảm 1% - Chuyến đầu Giao xe tận nơi MERCEDES E200 2022 Số tự động 5 chỗ Xăng Phường Phú Trung, Quận Tân Phú Chưa có chuyến 2.296K 2.275K /ngày 1.378K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/mercedes-e200-2022/KH24ZS"
   }
  ]
 }
