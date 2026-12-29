@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T01:37:33Z",
+ "updated_at": "2026-12-29T05:37:02Z",
  "new_cars": [
   {
    "found_at": "2026-12-22T16:32:14Z",
@@ -40,6 +40,14 @@
    "price_per_day": "1.650K",
    "text": "Giảm 1% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BMW X3 XDRIVE28I 2011 Số tự động 4 chỗ Xăng Phường 04, Quận Phú Nhuận Chưa có chuyến 1.665K 1.650K /ngày 999K gói 4 giờ",
    "url": "https://www.mioto.vn/car/bmw-x3-xdrive28i-2011/K4MFQC"
+  },
+  {
+   "found_at": "2026-12-29T05:37:02Z",
+   "id": "KF3L6U",
+   "group": "byd",
+   "price_per_day": "1.046K",
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD DOLPHIN 2026 Số tự động 5 chỗ Điện Phường 10, Quận Gò Vấp Chưa có chuyến 1.068K 1.046K /ngày 641K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/byd-dolphin-2026/KF3L6U"
   }
  ]
 }
