@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T09:37:17Z",
+ "updated_at": "2026-12-29T13:37:18Z",
  "new_cars": [
   {
    "found_at": "2026-12-22T16:32:14Z",
@@ -48,6 +48,14 @@
    "price_per_day": "1.046K",
    "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD DOLPHIN 2026 Số tự động 5 chỗ Điện Phường 10, Quận Gò Vấp Chưa có chuyến 1.068K 1.046K /ngày 641K gói 4 giờ",
    "url": "https://www.mioto.vn/car/byd-dolphin-2026/KF3L6U"
+  },
+  {
+   "found_at": "2026-12-29T13:37:18Z",
+   "id": "KFCKSU",
+   "group": "bmw",
+   "price_per_day": "1.620K",
+   "text": "Giảm 1% - Chuyến đầu Miễn phí giao xe BMW 320I M SPORT 2017 Số tự động 4 chỗ Xăng Phường Bình An, Thị xã Dĩ An Chưa có chuyến 1.642K 1.620K /ngày",
+   "url": "https://www.mioto.vn/car/bmw-320i-m-sport--2017/KFCKSU"
   }
  ]
 }
