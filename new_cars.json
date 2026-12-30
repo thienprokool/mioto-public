@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T01:37:05Z",
+ "updated_at": "2026-12-30T05:37:22Z",
  "new_cars": [
   {
    "found_at": "2026-12-23T06:21:35Z",
@@ -48,6 +48,14 @@
    "price_per_day": "1.620K",
    "text": "Giảm 1% - Chuyến đầu Miễn phí giao xe BMW 320I M SPORT 2017 Số tự động 4 chỗ Xăng Phường Bình An, Thị xã Dĩ An Chưa có chuyến 1.642K 1.620K /ngày",
    "url": "https://www.mioto.vn/car/bmw-320i-m-sport--2017/KFCKSU"
+  },
+  {
+   "found_at": "2026-12-30T05:37:22Z",
+   "id": "K2GP6T",
+   "group": "mercedes",
+   "price_per_day": "2.044K",
+   "text": "Giảm 1% - Chuyến đầu Miễn thế chấp Giao xe tận nơi MERCEDES GLC 250 4MATIC 2016 Số tự động 5 chỗ Xăng Phường Hiệp Bình Phước, Quận Thủ Đức Chưa có chuyến 2.058K 2.044K /ngày",
+   "url": "https://www.mioto.vn/car/mercedes-glc-250-4matic-2016/K2GP6T"
   }
  ]
 }
