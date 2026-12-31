@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T06:56:38Z",
+ "updated_at": "2026-12-31T09:37:26Z",
  "new_cars": [
   {
    "found_at": "2026-12-25T09:37:28Z",
@@ -56,6 +56,22 @@
    "price_per_day": "1.999K",
    "text": "Giảm 1% - Chuyến đầu Miễn thế chấp MERCEDES GLC 300 2018 Số tự động 5 chỗ Xăng Xã Đông Thạnh, Huyện Hóc Môn Chưa có chuyến 2.020K 1.999K /ngày",
    "url": "https://www.mioto.vn/car/mercedes-glc-300-2018/KKKXRD"
+  },
+  {
+   "found_at": "2026-12-31T09:37:26Z",
+   "id": "KLAQHT",
+   "group": "bmw",
+   "price_per_day": "1.332K",
+   "text": "Miễn thế chấp Giao xe tận nơi BMW 320i 2010 Số tự động 5 chỗ Xăng Phường Cát Lái, Quận Thủ Đức 5.0 • 13 chuyến 1.332K /ngày 1.212K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/bmw-320i--2010/KLAQHT"
+  },
+  {
+   "found_at": "2026-12-31T09:37:26Z",
+   "id": "K2FYX5",
+   "group": "mg7",
+   "price_per_day": "1.433K",
+   "text": "Miễn thế chấp MG7 1.5T LUXURY 2024 Số tự động 5 chỗ Xăng Phường An Phú, TP Thủ Đức 4.6 • 19 chuyến 1.433K /ngày 827K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/mg7-15t-luxury-2024/K2FYX5"
   }
  ]
 }
