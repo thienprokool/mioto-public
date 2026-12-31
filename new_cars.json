@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T01:37:12Z",
+ "updated_at": "2026-12-31T05:37:16Z",
  "new_cars": [
   {
    "found_at": "2026-12-25T09:37:28Z",
@@ -48,6 +48,14 @@
    "price_per_day": "2.044K",
    "text": "Giảm 1% - Chuyến đầu Miễn thế chấp Giao xe tận nơi MERCEDES GLC 250 4MATIC 2016 Số tự động 5 chỗ Xăng Phường Hiệp Bình Phước, Quận Thủ Đức Chưa có chuyến 2.058K 2.044K /ngày",
    "url": "https://www.mioto.vn/car/mercedes-glc-250-4matic-2016/K2GP6T"
+  },
+  {
+   "found_at": "2026-12-31T05:37:16Z",
+   "id": "KKKXRD",
+   "group": "mercedes",
+   "price_per_day": "1.999K",
+   "text": "Giảm 1% - Chuyến đầu Miễn thế chấp MERCEDES GLC 300 2018 Số tự động 5 chỗ Xăng Xã Đông Thạnh, Huyện Hóc Môn Chưa có chuyến 2.020K 1.999K /ngày",
+   "url": "https://www.mioto.vn/car/mercedes-glc-300-2018/KKKXRD"
   }
  ]
 }
