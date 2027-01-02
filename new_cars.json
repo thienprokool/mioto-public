@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T01:37:06Z",
+ "updated_at": "2027-01-02T05:37:33Z",
  "new_cars": [
   {
    "found_at": "2026-12-27T13:37:20Z",
@@ -64,6 +64,14 @@
    "price_per_day": "1.433K",
    "text": "Miễn thế chấp MG7 1.5T LUXURY 2024 Số tự động 5 chỗ Xăng Phường An Phú, TP Thủ Đức 4.6 • 19 chuyến 1.433K /ngày 827K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mg7-15t-luxury-2024/K2FYX5"
+  },
+  {
+   "found_at": "2027-01-02T05:37:33Z",
+   "id": "K4MFQA",
+   "group": "byd",
+   "price_per_day": "1.011K",
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD ATTO 3 PREMIUM 2024 Số tự động 5 chỗ Điện Phường Bình Trị Đông, Quận Bình Tân Chưa có chuyến 1.032K 1.011K /ngày 619K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/byd-atto-3-premium-2024/K4MFQA"
   }
  ]
 }

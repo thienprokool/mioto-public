@@ -528,7 +528,7 @@
    "area": "Tan Binh",
    "price": "2.952K",
    "group": "bmw",
-   "text": "Giao xe tận nơi BMW 330I M SPORT 2026 Số tự động 4 chỗ Xăng Phường 13, Quận Tân Bình 5.0 • 2 chuyến 2.952K /ngày 1.722K gói 4 giờ",
+   "text": "Giao xe tận nơi BMW 330I M SPORT 2026 Số tự động 4 chỗ Xăng Phường 13, Quận Tân Bình 5.0 • 3 chuyến 2.952K /ngày 1.722K gói 4 giờ",
    "url": "https://www.mioto.vn/car/bmw-330i-m-sport-2026/KHA43D",
    "last_seen": "2027-01-02"
   },
@@ -662,7 +662,7 @@
    "text": "Miễn thế chấp MERCEDES C200 2011 Số tự động 4 chỗ Xăng Phường Bình Trị Đông, Quận Bình Tân 5.0 • 2 chuyến 1.045K /ngày",
    "url": "https://www.mioto.vn/car/mercedes-c200-2011/KEHW7Y",
    "group": "mercedes",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "K29G29": {
    "text": "Miễn thế chấp Giao xe tận nơi HONDA CRV E:HEV 2016 Số tự động 5 chỗ Xăng Thị trấn Củ Chi, Huyện Củ Chi 5.0 • 2 chuyến 1.251K /ngày",
@@ -674,7 +674,7 @@
    "text": "Giao xe tận nơi MERCEDES S400l 2016 Số tự động 5 chỗ Xăng Phường Tân Thới Nhất, Quận 12 Chưa có chuyến 4.536K /ngày 2.755K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mercedes-s400l-2016/K2VPAM",
    "group": "mercedes",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "KH4Y5Q": {
    "text": "BMW 520i 2014 Số tự động 4 chỗ Xăng Phường 22, Quận Bình Thạnh Chưa có chuyến 2.876K /ngày 1.705K gói 4 giờ",
@@ -974,7 +974,7 @@
    "text": "Giao xe tận nơi MERCEDES S450 L LUXURY 2018 Số tự động 4 chỗ Xăng Phường Tân Định, Quận 1 Chưa có chuyến 6.314K /ngày",
    "url": "https://www.mioto.vn/car/mercedes-s450-l-luxury-2018/KK53KG",
    "group": "mercedes",
-   "last_seen": "2027-01-01"
+   "last_seen": "2027-01-02"
   },
   "K43G9M": {
    "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD SEALION 6 PREMIUM 2025 Số tự động 5 chỗ Xăng & điện Phường Bình Trưng Đông, Quận Thủ Đức Chưa có chuyến 1.587K 1.565K /ngày 947K gói 4 giờ Thời g",
@@ -1052,6 +1052,12 @@
    "text": "Miễn thế chấp MG7 1.5T LUXURY 2024 Số tự động 5 chỗ Xăng Phường An Phú, TP Thủ Đức 4.6 • 19 chuyến 1.433K /ngày 827K gói 4 giờ",
    "url": "https://www.mioto.vn/car/mg7-15t-luxury-2024/K2FYX5",
    "group": "mg7",
+   "last_seen": "2027-01-02"
+  },
+  "K4MFQA": {
+   "text": "Giảm 2% - Chuyến đầu Miễn thế chấp Giao xe tận nơi BYD ATTO 3 PREMIUM 2024 Số tự động 5 chỗ Điện Phường Bình Trị Đông, Quận Bình Tân Chưa có chuyến 1.032K 1.011K /ngày 619K gói 4 giờ",
+   "url": "https://www.mioto.vn/car/byd-atto-3-premium-2024/K4MFQA",
+   "group": "byd",
    "last_seen": "2027-01-02"
   }
  }
